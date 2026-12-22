@@ -5,7 +5,7 @@
     android:viewportHeight="108">
     <!-- Top display bar -->
     <path
-        android:fillColor="#1F2B44"
+        android:fillColor="#1A1A1A"
         android:pathData="M31,28h46a4,4 0 0,1 4,4v12a4,4 0 0,1 -4,4h-46a4,4 0 0,1 -4,-4v-12a4,4 0 0,1 4,-4z" />
     <!-- Plus symbol -->
     <path

@@ -17,10 +17,10 @@
   - کپی سریع نتیجه و بازخورد لمسی (Haptic).
 
 ## دانلود APK
-آخرین نسخه فایل نصبی APK را مستقیماً از لینک زیر دانلود کنید:
+آخرین نسخه فایل نصبی APK (نسخه `v1.0.1` با تم مشکی خالص **AMOLED**) را مستقیماً دانلود کنید:
 
-- **[دانلود EngineeringCalculator-v1.0.0-debug.apk (~15 MB)](https://github.com/navidtaji/EngineeringCalculator/raw/apk-releases/EngineeringCalculator-v1.0.0-debug.apk)**
-- **SHA-256:** `ea53c3a25dc51d65d42b052b2db3cdc212e3d700cba3be33d3334fb4f6dbf147`
+- **[دانلود EngineeringCalculator-v1.0.1-debug.apk (~15 MB)](https://github.com/navidtaji/EngineeringCalculator/raw/apk-releases/EngineeringCalculator-v1.0.1-debug.apk)**
+- **SHA-256:** `972f603b581514eea5557d5a86827e0ab2d310dffb1835fd7b88e76bd9b0fa82`
 - صفحه انتشارها: **[Releases](https://github.com/navidtaji/EngineeringCalculator/releases)**
 
 ## ساخت پروژه (Android Studio)
