@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Top display bar -->
+    <path
+        android:fillColor="#1F2B44"
+        android:pathData="M31,28h46a4,4 0 0,1 4,4v12a4,4 0 0,1 -4,4h-46a4,4 0 0,1 -4,-4v-12a4,4 0 0,1 4,-4z" />
+    <!-- Plus symbol -->
+    <path
+        android:fillColor="#2DD4BF"
+        android:pathData="M35,55h4v14h-4zM30,60h14v4h-14z" />
+    <!-- Equals symbol -->
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M62,56h18v4h-18zM62,64h18v4h-18z" />
+    <!-- Minus symbol -->
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M30,77h14v4h-14z" />
+    <!-- Multiply / X symbol -->
+    <path
+        android:fillColor="#7DB1FF"
+        android:pathData="M65,73l12,12l-2.8,2.8l-12,-12zM77,75.8l-12,12l-2.8,-2.8l12,-12z" />
+</vector>
